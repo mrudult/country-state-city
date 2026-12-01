@@ -1421,6 +1421,13 @@
       "longitude": "-90.15094000"
    },
    {
+      "name": "Easton",
+      "countryCode": "US",
+      "stateCode": "IL",
+      "latitude": "40.23222000",
+      "longitude": "-89.84333000"
+   },
+   {
       "name": "Edgar County",
       "countryCode": "US",
       "stateCode": "IL",
