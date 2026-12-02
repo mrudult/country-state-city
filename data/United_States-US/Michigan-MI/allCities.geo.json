@@ -294,6 +294,13 @@
       "longitude": "-85.01805000"
    },
    {
+      "name": "Belmont",
+      "countryCode": "US",
+      "stateCode": "MI",
+      "latitude": "43.06336000",
+      "longitude": "-85.61142000"
+   },
+   {
       "name": "Benton Harbor",
       "countryCode": "US",
       "stateCode": "MI",
