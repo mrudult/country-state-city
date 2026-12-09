@@ -2499,6 +2499,13 @@
       "longitude": "-88.04283000"
    },
    {
+      "name": "Ingleside",
+      "countryCode": "US",
+      "stateCode": "IL",
+      "latitude": "42.38083000",
+      "longitude": "-88.13861000"
+   },
+   {
       "name": "Inverness",
       "countryCode": "US",
       "stateCode": "IL",
@@ -3101,6 +3108,13 @@
       "longitude": "-88.12758000"
    },
    {
+      "name": "Lostant",
+      "countryCode": "US",
+      "stateCode": "IL",
+      "latitude": "41.12056000",
+      "longitude": "-89.06833000"
+   },
+   {
       "name": "Louisville",
       "countryCode": "US",
       "stateCode": "IL",
@@ -3659,6 +3673,13 @@
       "stateCode": "IL",
       "latitude": "37.08533000",
       "longitude": "-89.16257000"
+   },
+   {
+      "name": "Mounds",
+      "countryCode": "US",
+      "stateCode": "IL",
+      "latitude": "37.11472000",
+      "longitude": "-89.19917000"
    },
    {
       "name": "Mount Carmel",

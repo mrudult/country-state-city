@@ -1785,6 +1785,11 @@
       "stateCode": "IL"
    },
    {
+      "name": "Ingleside",
+      "countryCode": "US",
+      "stateCode": "IL"
+   },
+   {
       "name": "Inverness",
       "countryCode": "US",
       "stateCode": "IL"
@@ -2215,6 +2220,11 @@
       "stateCode": "IL"
    },
    {
+      "name": "Lostant",
+      "countryCode": "US",
+      "stateCode": "IL"
+   },
+   {
       "name": "Louisville",
       "countryCode": "US",
       "stateCode": "IL"
@@ -2611,6 +2621,11 @@
    },
    {
       "name": "Mound City",
+      "countryCode": "US",
+      "stateCode": "IL"
+   },
+   {
+      "name": "Mounds",
       "countryCode": "US",
       "stateCode": "IL"
    },
