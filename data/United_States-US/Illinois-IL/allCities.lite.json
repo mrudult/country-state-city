@@ -1425,6 +1425,11 @@
       "stateCode": "IL"
    },
    {
+      "name": "Golf",
+      "countryCode": "US",
+      "stateCode": "IL"
+   },
+   {
       "name": "Goodings Grove",
       "countryCode": "US",
       "stateCode": "IL"
@@ -2451,6 +2456,11 @@
    },
    {
       "name": "McLeansboro",
+      "countryCode": "US",
+      "stateCode": "IL"
+   },
+   {
+      "name": "Medinah",
       "countryCode": "US",
       "stateCode": "IL"
    },

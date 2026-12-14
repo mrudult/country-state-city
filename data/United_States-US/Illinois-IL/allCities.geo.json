@@ -1995,6 +1995,13 @@
       "longitude": "-88.48643000"
    },
    {
+      "name": "Golf",
+      "countryCode": "US",
+      "stateCode": "IL",
+      "latitude": "42.05756000",
+      "longitude": "-87.79200000"
+   },
+   {
       "name": "Goodings Grove",
       "countryCode": "US",
       "stateCode": "IL",
@@ -3435,6 +3442,13 @@
       "stateCode": "IL",
       "latitude": "38.09338000",
       "longitude": "-88.53561000"
+   },
+   {
+      "name": "Medinah",
+      "countryCode": "US",
+      "stateCode": "IL",
+      "latitude": "41.98139000",
+      "longitude": "-88.05111000"
    },
    {
       "name": "Melrose Park",
