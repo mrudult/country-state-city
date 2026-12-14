@@ -690,6 +690,11 @@
       "stateCode": "WI"
    },
    {
+      "name": "Ephraim",
+      "countryCode": "US",
+      "stateCode": "WI"
+   },
+   {
       "name": "Evansville",
       "countryCode": "US",
       "stateCode": "WI"
@@ -2056,6 +2061,11 @@
    },
    {
       "name": "Siren",
+      "countryCode": "US",
+      "stateCode": "WI"
+   },
+   {
+      "name": "Sister Bay",
       "countryCode": "US",
       "stateCode": "WI"
    },

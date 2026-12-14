@@ -1015,6 +1015,13 @@
       "longitude": "-84.65581000"
    },
    {
+      "name": "Eau Claire",
+      "countryCode": "US",
+      "stateCode": "MI",
+      "latitude": "41.98500000",
+      "longitude": "-86.29972000"
+   },
+   {
       "name": "Ecorse",
       "countryCode": "US",
       "stateCode": "MI",

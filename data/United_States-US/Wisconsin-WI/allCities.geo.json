@@ -966,6 +966,13 @@
       "longitude": "-90.27235000"
    },
    {
+      "name": "Ephraim",
+      "countryCode": "US",
+      "stateCode": "WI",
+      "latitude": "45.15639000",
+      "longitude": "-87.17111000"
+   },
+   {
       "name": "Evansville",
       "countryCode": "US",
       "stateCode": "WI",
@@ -2882,6 +2889,13 @@
       "stateCode": "WI",
       "latitude": "45.78578000",
       "longitude": "-92.38103000"
+   },
+   {
+      "name": "Sister Bay",
+      "countryCode": "US",
+      "stateCode": "WI",
+      "latitude": "45.18722000",
+      "longitude": "-87.12389000"
    },
    {
       "name": "Slinger",
